@@ -1,0 +1,11 @@
+# Azure AI Foundry (production)
+azure-ai-inference>=1.0.0b9
+azure-core>=1.30.0
+
+# Local testing
+ollama>=0.2.0
+
+# Core
+python-dotenv>=1.0.0
+rich>=13.0.0
+streamlit>=1.35.0
